@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background: #1a1a2e;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 340px;
+}
+
+.display {
+    background: #16213e;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+#result {
+    font-size: 48px;
+    font-weight: bold;
+    color: #ffffff;
+    min-height: 56px;
+    word-break: break-all;
+}
+
+#history {
+    font-size: 18px;
+    color: #888888;
+    margin-top: 10px;
+    min-height: 24px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    font-size: 24px;
+    font-weight: 600;
+    padding: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-number {
+    background: #2d2d44;
+    color: #ffffff;
+}
+
+.btn-number:hover {
+    background: #3d3d54;
+}
+
+.btn-operator {
+    background: #4a90d9;
+    color: #ffffff;
+}
+
+.btn-operator:hover {
+    background: #5a9fe9;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    color: #ffffff;
+}
+
+.btn-clear:hover {
+    background: #f75c4c;
+}
+
+.btn-delete {
+    background: #95a5a6;
+    color: #ffffff;
+}
+
+.btn-delete:hover {
+    background: #a5b5b6;
+}
+
+.btn-equals {
+    background: #27ae60;
+    color: #ffffff;
+    grid-row: span 2;
+}
+
+.btn-equals:hover {
+    background: #37be70;
+}
+
+.btn-zero {
+    grid-column: span 2;
+    background: #2d2d44;
+    color: #ffffff;
+}
+
+.btn-zero:hover {
+    background: #3d3d54;
+}
